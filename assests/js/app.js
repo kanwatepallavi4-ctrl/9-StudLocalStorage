@@ -101,6 +101,7 @@ function onEdit(ele) {
   localStorage.setItem('EditId',JSON.stringify(editId))
    let editObj = stdArr.find(ele=>ele.stdId===editId);
 
+   
 // to pathch data on the form control this code 
   fnameControl.value = editObj.fname;
   lnamecontrol.value = editObj.lname; 
